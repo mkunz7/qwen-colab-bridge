@@ -2,6 +2,8 @@
 
 This guide covers provisioning a Google Colab Tesla T4 runtime (15,360 MiB VRAM) and running Ollama on it for `qwen-colab-bridge`.
 
+https://github.com/blankhoney/qwen4-g4-turbo Qwen 4 35b abliterated is a better choice, but I couldn't get a 96gb colab G4 reservation
+
 ## 1. Provision & configure `ssh colab-t4`
 
 Install `google-colab-cli` (with `keyrings.alt` on headless Linux/WSL2 so OAuth credentials persist across sessions):
